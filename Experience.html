@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: url('https://media.istockphoto.com/id/1388635225/photo/businessman-click-on-skills.jpg?s=612x612&w=0&k=20&c=lsCABr8nyaj9E2gFnAuo5V0V_JnGz4d43IZVheP7eoo=') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Arial', sans-serif;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      width: 100%;
+      max-width: 800px;
+    }
+
+    h2 {
+      color: #e63946;
+    }
+
+    .skills-list {
+      margin-top: 20px;
+      list-style-type: none;
+      padding: 0;
+      color: #333;
+      font-size: 1.1rem;
+    }
+
+    .skills-list li {
+      margin-bottom: 12px;
+      padding: 12px;
+      background: #f8f9fa;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .skills-list li:hover {
+      background-color: #ffb703;
+      color: #fff;
+      transform: translateX(8px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .description {
+      display: none;
+      margin-top: 8px;
+      padding: 10px;
+      background: #edf2f7;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      color: #2d3748;
+    }
+
+    .back-button {
+      background-color: #2d6a4f;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 6px;
+      display: block;
+      text-align: center;
+      width: 100%;
+      margin-top: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #1b4f30;
+    }
+
+    .footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    .footer a {
+      color: #ffb703;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center py-10">
+
+  <!-- Main Content -->
+  <div class="container">
+    <h2 class="text-3xl font-bold text-center">Experience</h2>
+
+    <ul class="skills-list">
+      <li onclick="toggleDescription('penTest')">Redynox
+        <div id="penTest" class="description"> Conducted analysis of network traffic using Wireshark to identify threats and monitor packets.
+ Explored router security configurations, understanding and documenting encryption methods like
+ WPA2/WPA3.
+ Captured and analyzed real-time traffic to detect patterns of unauthorized access.
+ Identified packet-level issues and potential data leaks using filters and flags.</div>
+      </li>
+
+      <li onclick="toggleDescription('vulnAssess')"> NIT Trichy
+        <div id="vulnAssess" class="description"> I am proud to announce the successful completion of my internship in Cyber Security at the 
+National Institute of Technology, Tiruchirappalli (NIT Trichy). This experience, which took place 
+from May 15 to July 31, 2025, provided me with an outstanding opportunity to deepen my skills 
+and gain practical knowledge under the guidance of my supervisor. I am grateful for the chance to 
+have worked with such a prestigious institution and for the exceptional learning experience it 
+provided.</div>
+      </li>
+
+      <li onclick="toggleDescription('incident')">Digisuraksha Parhari Foundation
+        <div id="incident" class="description"> I'm excited to share that I have successfully completed my internship with the Digisuraksha 
+Parhari Foundation, which took place from April 10 to May 25, 2025. This experience allowed me 
+to apply and develop my skills in , cybersecurity, digital forensics, network security and gain 
+valuable, hands-on experience. I'm grateful for the opportunity and look forward to using this 
+knowledge in my future endeavors.</div>
+      </li>
+
+      <li onclick="toggleDescription('python')">Koyya Enterprises Private Limited
+        <div id="python" class="description">During my experience at Koyya Enterprises, I worked as an IoT Design and Research Intern, 
+where I contributed to: Designing and prototyping IoT-based solutions for real-world applications 
+Conducting research on sensor integration, communication protocols, and system optimization 
+Experimenting with microcontrollers (ESP32/Arduino) and cloud platforms for data collection and 
+automation Collaborating with the team to refine system designs and improve performance This 
+role allowed me to strengthen my skills in IoT architecture, embedded systems, and applied 
+research, while also enhancing my ability to innovate and adapt technology for practical use 
+cases.
+</div>
+      </li>
+
+      <li onclick="toggleDescription('linux')">Palo Alto Networks 
+        <div id="linux" class="description"> Learning advanced network security concepts such as firewalls, intrusion detection/prevention, and threat intelligence
+
+Assisting in configuring and monitoring Palo Alto Next-Gen Firewalls for real-world security use cases
+
+Working on incident analysis and threat hunting with industry-standard tools
+
+Researching cybersecurity trends and best practices to enhance network defense strategies</div>
+      </li>
+
+      <li onclick="toggleDescription('analytical')">Juniper Networks
+        <div id="analytical" class="description">Gaining hands-on exposure to Juniper routers, switches, and networking protocols
+
+Learning to configure, test, and troubleshoot enterprise-grade network setups
+
+Exploring concepts like routing, switching, and network automation
+
+Collaborating on research and lab exercises to improve network efficiency and scalability</div>
+      </li>
+
+      
+    </ul>
+
+    <!-- Back Button -->
+    <a href="index.html" class="back-button">Back to Home</a>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>© 2025 Siva Ganisetti | 
+      <a href="https://www.linkedin.com/in/siva-ganisetti-b59b52294/" target="_blank">LinkedIn</a> | 
+      <a href="https://github.com/sivaganisetti369" target="_blank">GitHub</a>
+    </p>
+  </div>
+
+  <!-- JavaScript for toggle -->
+  <script>
+    function toggleDescription(id) {
+      const element = document.getElementById(id);
+      if (element.style.display === "block") {
+        element.style.display = "none";
+      } else {
+        // Close all other descriptions first
+        document.querySelectorAll('.description').forEach(desc => desc.style.display = "none");
+        element.style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>
